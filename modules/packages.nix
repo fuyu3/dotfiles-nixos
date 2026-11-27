@@ -39,6 +39,7 @@ in {
     kitty
     krita
     less
+    loupe
     nautilus
     networkmanagerapplet
     nwg-look
