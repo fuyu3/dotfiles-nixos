@@ -66,6 +66,7 @@ in {
     wl-clipboard
     wl-clip-persist
     
+    android-tools
     cargo
     cmake
     curl

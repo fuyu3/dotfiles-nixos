@@ -76,7 +76,7 @@ wr({ class = "^(org.gnome.SystemMonitor)$" }, { center = true, size = "(monitor_
 wr({ fullscreen = true }, { idle_inhibit = "fullscreen" })
 
 wr({ tag = "wallpaper" }, { float = true, opacity = "0.9 0.7", size = "(monitor_w*0.7) (monitor_h*0.7)" })
-wr({ tag = "viewer" }, { float = true, opacity = "0.82 0.75" })
+wr({ tag = "viewer" }, { float = true })
 wr({ class = "([Zz]oom|onedriver|onedriver-launcher)" }, { float = true })
 wr({ class = "^(mpv|com.github.rafostar.Clapper)$" }, { float = true })
 wr({ class = "^([Qq]alculate-gtk)$" }, { float = true })
