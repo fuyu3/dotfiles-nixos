@@ -21,6 +21,7 @@ in {
     e2fsprogs
     fastfetch
     ffmpeg
+    file-roller
     gamescope
     gnome-calculator
     gnome-characters
