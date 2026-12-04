@@ -59,6 +59,7 @@ in {
     qt6.qttools
     qt6.qt5compat
     smartmontools
+    unrar
     unzip
     virt-manager
     vscode
