@@ -39,7 +39,6 @@ in {
     kitty
     krita
     less
-    logmein-hamachi
     loupe
     nautilus
     networkmanagerapplet
@@ -122,5 +121,7 @@ in {
     enable = true;
     binfmt = true;
   };
+
+  services.logmein-hamachi.enable = true;
 
 }
