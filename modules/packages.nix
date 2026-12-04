@@ -30,6 +30,7 @@ in {
     gnome-text-editor
     goverlay
     grim
+    hamachi
     hypridle
     hyprpicker
     hyprshot
