@@ -30,7 +30,6 @@ in {
     gnome-text-editor
     goverlay
     grim
-    hamachi
     hypridle
     hyprpicker
     hyprshot
@@ -40,6 +39,7 @@ in {
     kitty
     krita
     less
+    logmein-hamachi
     loupe
     nautilus
     networkmanagerapplet
