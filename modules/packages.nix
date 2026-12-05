@@ -1,4 +1,4 @@
-{ pkgs, spicetify-nix, ... }:
+{ pkgs, spicetify-nix, lib, ... }:
 
 let
 
@@ -125,5 +125,6 @@ in {
   };
 
   services.logmein-hamachi.enable = true;
+  systemd.services.logmein-hamachi.wantedBy = lib.mkForce [];
 
 }
