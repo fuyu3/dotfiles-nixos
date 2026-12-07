@@ -58,6 +58,29 @@
     LC_TIME = "pt_BR.UTF-8";
   };
 
+  nixpkgs.overlays = [
+    (final: prev: {
+      discord = prev.discord.override {
+        unwrappedDiscord =
+          prev.discord.passthru.unwrappedDiscord.overrideAttrs (old: {
+            nativeBuildInputs =
+              (old.nativeBuildInputs or [ ]) ++ [ final.jq ];
+
+            postInstall = (old.postInstall or "") + ''
+              build_info="$out/opt/Discord/resources/build_info.json"
+
+              ${final.jq}/bin/jq \
+                --arg modules "$out/opt/Discord/modules" \
+                '.newUpdater = false | .localModulesRoot = $modules' \
+                "$build_info" > "$build_info.tmp"
+
+              mv "$build_info.tmp" "$build_info"
+            '';
+          });
+      };
+    })
+  ];
+
   services.openssh = {
     enable = true; 
     settings = {
