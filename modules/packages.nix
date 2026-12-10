@@ -127,4 +127,6 @@ in {
   services.logmein-hamachi.enable = true;
   systemd.services.logmein-hamachi.wantedBy = lib.mkForce [];
 
+  programs.nix-ld.enable = true;
+
 }

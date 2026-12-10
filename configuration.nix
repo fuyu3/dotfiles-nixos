@@ -84,7 +84,6 @@
     '';
   };
 
-
   nixpkgs.overlays = [
     (final: prev: {
       discord = prev.discord.override {
@@ -108,6 +107,5 @@
     })
   ];
 
-  
   system.stateVersion = "26.05";
 }
