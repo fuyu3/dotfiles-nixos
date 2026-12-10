@@ -149,6 +149,11 @@ in {
     libice
     fontconfig
     freetype
+    vulkan-loader
+    SDL2
+    libgbm
+    libdrm
+    libxkbcommon
   ];
 
 }
