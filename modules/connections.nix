@@ -9,6 +9,11 @@
     dns = "systemd-resolved";
   };
 
+  networking.networkmanager.insertNameservers = [
+    "1.1.1.1"
+    "1.0.0.1"
+  ];
+
   services.resolved.enable = true;
 
   networking.nameservers = [

@@ -63,6 +63,7 @@ in {
     unrar
     unzip
     virt-manager
+    vlc
     vscode
     wallust
     wl-clipboard
